@@ -1,0 +1,14 @@
+# chave da Riot: NUNCA sobe pro GitHub
+.env
+
+# ambiente virtual e lixo do Python
+.venv/
+__pycache__/
+*.pyc
+
+# partidas baixadas da API e o JSON gerado (o dados.txt SOBE: assim o programa roda sem chave)
+data/raw/
+data/champions.json
+
+# configurações pessoais do VS Code
+.vscode/
