@@ -1,0 +1,34 @@
+classDiagram
+  class RiotAPI {
+    chave
+    url
+    intervalo
+    ultimo_pedido
+    _get(caminho, params)
+    busca_puuid(nome, tag)
+    busca_ids_partidas(puuid, quantidade)
+    busca_partida(match_id)
+  }
+  class Analisador {
+    entrada
+    saida
+    linhas
+    champions
+    le_arquivo()
+    processa_linhas()
+    salva_dicionario()
+    le_json()
+    processa_dados()
+    str()
+  }
+  class coletor["coletor.py (thread 1)"]
+  class organizador["organizador.py (thread 2)"]
+  class perguntas["perguntas.py"]
+  class app["app.py (Streamlit)"]
+  class main["main.py (terminal)"]
+
+  coletor ..> RiotAPI : usa
+  coletor ..> organizador : fila de partidas
+  main ..> Analisador : usa
+  app ..> Analisador : usa
+  app ..> perguntas : usa
