@@ -12,7 +12,7 @@ from src.riot_api import RiotAPI, carrega_chave
 from src.coletor import coleta
 from src.organizador import organiza
 
-QTD_PARTIDAS = 500
+QTD_PARTIDAS = 5000
 DADOS_BRUTOS = "data/dados.txt"
 
 

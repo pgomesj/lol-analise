@@ -1,163 +1,174 @@
 Nome do Campeao;Win Rate (%);Pick Rate (%);Rotas;Counters (mais fortes contra);Sinergias (funcionam bem com)
-Aatrox;46.15%;8.67%;Top;FiddleSticks, Ezreal, Leblanc;Nidalee, Pyke, Morgana
-Ahri;44.19%;14.33%;Mid;Akshan, Jinx, Morgana;Tristana, Soraka, Rammus
-Akali;50.00%;8.00%;Mid e Top;Akshan, Alistar, Jax;Hwei, Talon, Lucian
-Akshan;80.00%;3.33%;Mid;Karma, Ahri, Ekko;Khazix, Teemo, Naafiri
-Alistar;63.16%;6.33%;Suporte;Bard, Ezreal, Zeri;Amumu, Gragas, Galio
-Ambessa;50.00%;3.33%;Top;Nami, Zed, Kaisa;Senna, Velkoz, Sylas
-Amumu;66.67%;6.00%;Jungle;Gragas, Akali, Talon;Alistar, Lulu, Yasuo
-Anivia;33.33%;4.00%;Mid e Top;Kaisa, Nautilus, Kassadin;Jinx, Soraka, Rammus
-Annie;57.14%;2.33%;Mid e Top;Kaisa, Singed;Nami, LeeSin, Yone
-Aphelios;40.74%;9.00%;ADC;Anivia, Darius, FiddleSticks;Kindred, Pyke, Nami
-Ashe;28.12%;10.67%;ADC;Ahri, Braum, Chogath;Lulu, Yone, Ezreal
-AurelionSol;83.33%;2.00%;ADC;Ezreal, TahmKench, Yone;Talon
-Aurora;66.67%;4.00%;Mid;Karma, Aphelios, JarvanIV;Jhin, Jinx, Ambessa
-Azir;53.85%;4.33%;Mid;Milio, Yasuo, Karma;Thresh, Sion, JarvanIV
-Bard;57.14%;2.33%;Suporte;Alistar;Kaisa, Vi, Teemo
-Belveth;55.56%;3.00%;Jungle;Soraka, Yasuo, Shaco;Lux, Shen, Teemo
-Blitzcrank;35.71%;4.67%;Suporte;Alistar, Darius, Ezreal;JarvanIV, Zed, Kaisa
-Brand;30.00%;3.33%;Suporte e ADC;Jhin, Lissandra, Pantheon;Jhin
-Braum;53.33%;5.00%;Suporte;Sivir, MasterYi, Yone;Chogath, Jinx, Malphite
-Briar;35.71%;4.67%;Jungle;Quinn, Nami, Viktor;Braum, Jhin, Zyra
-Caitlyn;40.54%;12.33%;ADC;Gangplank, Jhin, Janna;Gragas, Gangplank, Darius
-Camille;44.44%;6.00%;Top e Suporte;Karthus, Viktor, Nami;Qiyana, Taliyah, Ezreal
-Cassiopeia;57.14%;2.33%;Mid e ADC;Amumu, Karma, Jhin;JarvanIV, Zac
-Chogath;38.10%;7.00%;Top e Jungle;Amumu, Karma, Qiyana;Galio, Kaisa, Braum
-Corki;33.33%;5.00%;ADC;Ekko, Lulu, Lux;Zed, MonkeyKing, Karma
-Darius;63.16%;6.33%;Top;Shyvana, Vayne, Shen;Zilean, Zed, Lux
-Diana;39.29%;9.33%;Mid e Jungle;Aatrox, Ekko, Khazix;Ezreal, Gragas, Nami
-DrMundo;42.86%;2.33%;Top;Lux, Janna, Kaisa;Ahri, Neeko, Tristana
-Draven;37.50%;2.67%;ADC;Talon, Viego;Diana
-Ekko;46.34%;13.67%;Jungle e Mid;Akshan, Jhin, Kennen;KogMaw, Yone, Rengar
-Elise;55.56%;3.00%;Jungle e Suporte;Kaisa, Alistar, Zac;Jhin, Viego, Nami
-Evelynn;36.36%;3.67%;Jungle;Hwei, Kassadin, Viego;Camille, Lulu, Lux
-Ezreal;42.11%;19.00%;ADC e Mid;Akshan, Akali, AurelionSol;Gragas, Diana, Nautilus
-FiddleSticks;62.50%;2.67%;Jungle;Caitlyn, Vladimir, Aphelios;Ezreal, Zed
-Fiora;43.75%;5.33%;Top;Diana, Ezreal, Jax;Alistar, Akali, Galio
-Fizz;47.06%;5.67%;Mid;Lucian, Pantheon, Nami;Sion, Jinx, Sivir
-Galio;63.64%;3.67%;Mid;Ashe, Lux, Yone;Alistar, Chogath, Sivir
-Gangplank;50.00%;8.00%;Top;Akali, Braum, Jhin;Caitlyn, Jinx, Karma
-Garen;53.85%;4.33%;Top;Irelia, Karthus, Lux;Milio, Zed, Ashe
-Gnar;44.44%;3.00%;Top;Kaisa, Karma, Malphite;Nami, Belveth
-Gragas;66.67%;8.00%;Top e Jungle;Sylas, Ekko, Nami;Alistar, Caitlyn, Diana
-Graves;69.23%;4.33%;Jungle;Diana, Lux, Lulu;Thresh, Ziggs, Yunara
-Gwen;30.00%;3.33%;Jungle e Top;Jinx, Yone, Yuumi;Ahri, Tristana, Ezreal
-Hecarim;56.52%;7.67%;Jungle;Ahri, Aphelios, Galio;Jhin, Gragas, Yone
-Hwei;36.84%;6.33%;Mid e ADC;Lucian, Leblanc, Pantheon;Akali, Sion, Viego
-Illaoi;57.14%;2.33%;Top;Karma, Milio, Viktor;Rell, Jhin, Kassadin
-Irelia;45.45%;7.33%;Top e Mid;Briar, Amumu, Sivir;Kaisa, Viego, Jhin
-Janna;53.85%;8.67%;Suporte;Ahri, Amumu, Lucian;Lux, MissFortune, Kayle
-JarvanIV;55.56%;6.00%;Jungle;Belveth, Shen, Nami;Blitzcrank, Cassiopeia, Sion
-Jax;47.06%;5.67%;Top;Camille, Xayah, Rakan;Jinx, Ryze, Vladimir
-Jayce;42.86%;4.67%;Top;Akshan, Amumu, Fizz;Ahri, Pyke, Nautilus
-Jhin;60.00%;16.67%;ADC;Gragas, MonkeyKing, Malzahar;Aurora, Kassadin, Hecarim
-Jinx;61.36%;14.67%;ADC;Gragas, Lux, Karma;Gangplank, Fizz, Aurora
-KSante;10.00%;3.33%;Top;Aphelios, Ekko, Lux;Kaisa, Akali, Hecarim
-Kaisa;55.17%;19.33%;ADC;Corki, Fizz, Graves;Bard, Gragas, Irelia
-Kalista;69.23%;4.33%;ADC;Sona, Nidalee, Seraphine;Lux, Renata, Ekko
-Karma;48.98%;16.33%;Suporte;Aphelios, Diana, Hecarim;Gangplank, Olaf, Rammus
-Karthus;63.64%;3.67%;Jungle e ADC;Chogath, Ezreal, Kaisa;Lux, MasterYi, Thresh
-Kassadin;56.00%;8.33%;Mid;Ezreal, Fiora, Ekko;Jhin, Lux, Lucian
-Katarina;41.67%;8.00%;Mid;Alistar, Chogath, Kaisa;MissFortune, Smolder, Olaf
-Kayle;45.45%;3.67%;Top;Gragas, Yone, Caitlyn;Janna, Jhin, Hecarim
-Kayn;40.00%;13.33%;Jungle;Akshan, Belveth, Gragas;Seraphine, Lux, Diana
-Kennen;58.33%;4.00%;Top;Darius, MissFortune, Zed;Qiyana, Thresh, Janna
-Khazix;58.33%;4.00%;Jungle;Talon, Akali, Irelia;Akshan, Jinx, Senna
-Kindred;33.33%;2.00%;Jungle;Smolder, Vladimir, Twitch;Aphelios, Thresh
-KogMaw;45.45%;3.67%;ADC e Mid;Thresh, Ezreal, Camille;Ekko, Riven, Locke
-Leblanc;75.00%;4.00%;Mid;Akali, Yasuo, Viego;Jhin, Nocturne, Lucian
-LeeSin;26.09%;7.67%;Jungle;Ahri, Amumu, Caitlyn;Yasuo, Aatrox, Annie
-Leona;50.00%;4.67%;Suporte;Graves, Jhin, Ahri;Vladimir, Zed, Gangplank
-Lillia;40.00%;3.33%;Jungle;Nami, Sivir, Twitch;MissFortune, Jhin, Ahri
-Lissandra;58.82%;5.67%;Mid e Top;Aatrox, Jinx, Yone;Vi, JarvanIV, Thresh
-Locke;33.33%;6.00%;Mid;Amumu, Darius, Lucian;Pyke, KogMaw, Lux
-Lucian;64.29%;9.33%;ADC;Ekko, Kayn, Zeri;Amumu, Gragas, Hecarim
-Lulu;47.92%;16.00%;Suporte;Amumu, FiddleSticks, KogMaw;Amumu, Ashe, Yasuo
-Lux;67.86%;18.67%;Mid e Suporte;Qiyana, Malzahar, Trundle;Darius, Janna, Ekko
-Malphite;45.45%;7.33%;Top;Aurora, Hecarim, MissFortune;Kassadin, Sivir, Lux
-Malzahar;47.06%;5.67%;Mid e Top;Gangplank, Vladimir, Shaco;Aphelios, Lulu, Talon
-MasterYi;40.91%;7.33%;Jungle;Lucian, Viego, Shen;Karthus, Lulu, Sona
-Mel;23.08%;4.33%;Mid e ADC;Graves, Darius, Lulu;Yone, Thresh, Aphelios
-Milio;36.00%;8.33%;Suporte;Akshan, Darius, Janna;Garen, Viktor, KogMaw
-MissFortune;50.00%;7.33%;ADC;Alistar, Braum, Kaisa;Aatrox, Janna, Lillia
-MonkeyKing;50.00%;5.33%;Jungle;Fizz, Syndra, Nautilus;Leblanc, Lucian, Yasuo
-Mordekaiser;42.86%;4.67%;Top;Jhin, Gangplank, Fiora;Lux, Ahri, Aurora
-Morgana;63.16%;6.33%;Suporte;Camille, Zed, Viego;Aatrox, Amumu, Yone
-Naafiri;20.00%;3.33%;Jungle;Katarina, Lucian, MissFortune;Akshan, Karma, Ahri
-Nami;60.32%;21.00%;Suporte;Kalista, Shaco, Lux;Hecarim, Aphelios, Annie
-Nasus;45.45%;3.67%;Top;Blitzcrank, Ekko, Garen;Evelynn, Lillia, Nami
-Nautilus;53.85%;8.67%;Suporte;Ornn, Lux, Varus;Ezreal, Tristana, Zed
-Neeko;50.00%;2.67%;Suporte e Jungle;Leona, MasterYi, Nautilus;DrMundo, Irelia, Hwei
-Nidalee;60.00%;3.33%;Jungle;Darius, Ekko, Jinx;Aatrox, Kaisa, Gragas
-Nocturne;54.55%;3.67%;Jungle;Lucian, Quinn, Seraphine;Nami, Yone, Leblanc
-Olaf;54.55%;3.67%;Top;Jinx, Aphelios, Ezreal;Karma, Katarina, Kaisa
-Orianna;100.00%;1.67%;Mid;;
-Ornn;83.33%;2.00%;Top;Nautilus;Varus, Viktor, Soraka
-Pantheon;71.43%;4.67%;Suporte;Ekko, Lulu, Shyvana;Kassadin, Quinn, Jhin
-Poppy;33.33%;2.00%;Suporte;Akali, Lucian, Fiora;Jinx
-Pyke;52.94%;5.67%;Suporte;Jhin, Jinx, Sona;Aatrox, Aphelios, Lux
-Qiyana;76.47%;5.67%;Jungle;Fizz, Ezreal, Quinn;Camille, Ezreal, Sivir
-Quinn;60.71%;9.33%;Top e Jungle;Cassiopeia, Jinx, Sylas;Zeri, Zed, Vladimir
-Rakan;50.00%;4.00%;Suporte;Nami, Vladimir, Lulu;Xayah, Ambessa, Kassadin
-Rammus;60.00%;3.33%;Jungle;Alistar, Jinx, Kaisa;Ahri, Karma, Anivia
-Rell;66.67%;4.00%;Suporte;Jhin, Briar, Janna;Illaoi, MissFortune, Kaisa
-Renekton;50.00%;5.33%;Top;Irelia, Kaisa, Nidalee;Yunara, Lulu, Ekko
-Rengar;41.18%;5.67%;Jungle;Ambessa, Aurora, Ezreal;Ekko, Lux, Sylas
-Riven;63.64%;3.67%;Top;Ahri, Janna, Swain;KogMaw, Aphelios, Briar
-Ryze;66.67%;2.00%;Mid;Ezreal;Jax, Fiora, Jinx
-Samira;30.00%;3.33%;ADC;Alistar, Briar, Hecarim;Kayn, Ekko, Leona
-Sejuani;33.33%;3.00%;Jungle e Top;XinZhao, Viego, Milio;Kassadin, Xayah, Lux
-Senna;61.54%;4.33%;Suporte;Caitlyn, Gragas, Karma;Ambessa, Khazix, Sylas
-Seraphine;20.83%;8.00%;Suporte;Aurora, Caitlyn, Gragas;Kayn, Lux, Jayce
-Sett;45.45%;3.67%;Top;TwistedFate, Talon, Aphelios;Kaisa, Lux, Kayn
-Shaco;46.15%;4.33%;Jungle;Ekko, Lux, Zed;Lucian, Nami, Aphelios
-Shen;75.00%;6.67%;Top;Yasuo, TahmKench, Aatrox;Lulu, Karma, Zed
-Shyvana;40.00%;5.00%;Jungle;Jhin, Kayn, Xayah;Karma, Nami, Ezreal
-Singed;33.33%;3.00%;Top;Annie, Caitlyn, Nami;Lux, Ezreal, Thresh
-Sion;48.00%;8.33%;Jungle e Top;Amumu, Jinx, Nidalee;Fizz, Azir, JarvanIV
-Sivir;65.22%;7.67%;ADC;Lissandra, Blitzcrank, Evelynn;Galio, Viego, Nami
-Smolder;46.15%;4.33%;ADC;Kalista, Kaisa, Chogath;Katarina, Akali, MasterYi
-Sona;60.00%;5.00%;Suporte;Lucian, Nami, Kassadin;Jinx, Lux, MasterYi
-Soraka;56.25%;5.33%;Suporte;Jinx, Lulu, Ezreal;Ahri, Anivia, Vi
-Swain;33.33%;4.00%;Suporte e ADC;Ezreal, Soraka, Yone;Jhin, Zed, Nami
-Sylas;38.46%;8.67%;Mid e Jungle;Alistar, Galio, Jinx;Ambessa, Senna, Xayah
-Syndra;52.17%;7.67%;Mid;Jhin, Seraphine, Sona;Jinx, Qiyana, Yasuo
-TahmKench;50.00%;2.00%;Top;AurelionSol, Jhin, Katarina;Diana, Ezreal
-Taliyah;61.11%;6.00%;Mid e Jungle;Diana, Fizz, Jinx;Camille, Shen, Sion
-Talon;51.85%;9.00%;Jungle;Evelynn, Ezreal, Lulu;Akali, Malzahar, Ezreal
-Teemo;36.36%;7.33%;Top;Akshan, Nami, Khazix;Akshan, Nocturne, Lux
-Thresh;37.14%;11.67%;Suporte;Aatrox, Akshan, Janna;Azir, Vladimir, Sion
-Tristana;53.85%;4.33%;ADC e Mid;Jhin, Vayne, Zed;Ahri, Nautilus, DrMundo
-Trundle;50.00%;2.00%;Top;Corki, Lux;Vayne
-Tryndamere;50.00%;2.00%;Top;Ahri, Yuumi;Xayah, Ezreal, Akali
-TwistedFate;70.00%;3.33%;Mid;Jinx, Pyke, Jax;Alistar, Amumu, Aphelios
-Twitch;38.10%;7.00%;ADC;Kaisa, Gnar, Nautilus;Nami, JarvanIV, Chogath
-Udyr;54.55%;3.67%;Jungle;Aphelios, Darius, Karma;Jinx, Yone, Lux
-Urgot;60.00%;1.67%;Top;Xayah;Nami
-Varus;70.00%;3.33%;ADC;Aatrox, Kaisa, Viktor;Ornn, Blitzcrank, Vi
-Vayne;66.67%;7.00%;ADC e Top;Jhin, Yasuo, Sivir;Hecarim, Lucian, Nami
-Veigar;28.57%;2.33%;Mid e ADC;Leona, Zed;Lucian, Nami
-Velkoz;33.33%;5.00%;Suporte e Mid;Caitlyn, Kaisa, Karma;Ambessa, Jhin, Aurora
-Vex;50.00%;2.67%;Mid;Ezreal, Kaisa, Malphite;Jinx, Kaisa, Hecarim
-Vi;81.82%;3.67%;Jungle;Ezreal, JarvanIV, Jhin;Bard, Ekko, Jhin
-Viego;50.00%;12.00%;Jungle;Amumu, Braum, Gragas;Kassadin, Jhin, Irelia
-Viktor;47.83%;7.67%;Mid;Katarina, Jax, MissFortune;Gragas, Ornn, Kaisa
-Vladimir;53.33%;10.00%;Mid e Top;Diana, Shen, Lux;Jax, Leona, Viego
-Volibear;80.00%;3.33%;Top e Jungle;Taliyah, Sylas, Renekton;Jhin, Lux, Nami
-Warwick;58.33%;4.00%;Jungle e Top;Hecarim, Lucian, Vayne;Lux, Kaisa, Fiora
-Xayah;54.17%;8.00%;ADC;Azir, Ezreal, JarvanIV;Amumu, Zed, Sylas
-Xerath;54.55%;3.67%;Mid e Suporte;Nami, Sivir, Jhin;Nami, Gangplank, MissFortune
-XinZhao;71.43%;2.33%;Jungle;Ezreal, Nami, Vladimir;Aphelios, Teemo
-Yasuo;47.92%;16.00%;Mid e Top;Ahri, Akshan, Ambessa;Amumu, Lulu, Syndra
-Yone;43.75%;16.00%;Mid e Top;Aurora, AurelionSol, Jinx;Hecarim, Ekko, Leblanc
-Yorick;22.22%;3.00%;Top;Lux, Nami, Yone;Blitzcrank, Elise, Lux
-Yunara;32.00%;8.33%;ADC;Gangplank, Caitlyn, Lucian;Renekton, Graves, Vladimir
-Yuumi;37.50%;8.00%;Suporte;Ahri, Braum, Ezreal;Jinx, Kayn, Zeri
-Zaahen;64.29%;4.67%;Top e Jungle;Yasuo, Hwei, Jhin;Kassadin, Nami, Caitlyn
-Zac;66.67%;4.00%;Jungle;Ashe, Elise, Kaisa;Cassiopeia, Nami, Jhin
-Zed;44.44%;15.00%;Mid e Top;Amumu, Braum, Gragas;Blitzcrank, Darius, Quinn
-Zeri;50.00%;4.67%;ADC;Ezreal, Hecarim, Lux;Zed, Quinn, Nami
-Ziggs;66.67%;2.00%;ADC;Aphelios;Ahri, Graves, Karma
-Zilean;55.00%;6.67%;Suporte e Top;JarvanIV, Azir, Lux;Darius, Ezreal, Jhin
-Zoe;31.25%;5.33%;Mid;Amumu, Ezreal, Fiora;Morgana, Xayah, Varus
-Zyra;44.44%;3.00%;Suporte e Jungle;Nami, Jinx, Yasuo;Jhin, Yone, Akali
+Aatrox;45.00%;7.20%;Top;Aurora, Braum, Kennen;TahmKench, Ziggs, Volibear
+Ahri;48.88%;13.34%;Mid;Kled, XinZhao, Zilean;Leblanc, Neeko, Rumble
+Akali;47.31%;8.92%;Mid e Top;Draven, Illaoi, Orianna;Diana, Hwei, Gwen
+Akshan;50.69%;2.88%;Mid;Blitzcrank, DrMundo, Kindred;Alistar, Braum, JarvanIV
+Alistar;55.96%;6.54%;Suporte;Draven, Skarner, Lissandra;Akshan, Teemo, Xerath
+Ambessa;56.86%;4.08%;Top;Belveth, Brand, Briar;Leona, Gwen, Ivern
+Amumu;51.85%;2.70%;Jungle;Ambessa, Camille, Fizz;Bard, KogMaw, Karthus
+Anivia;51.48%;3.38%;Mid e Top;Annie, Diana, Illaoi;Blitzcrank, Darius, Hecarim
+Annie;58.33%;2.88%;Mid;Evelynn, Kled, Kassadin;Elise, Corki, Fizz
+Aphelios;47.15%;5.26%;ADC;Annie, FiddleSticks, Kennen;Sejuani, Velkoz, Nasus
+Ashe;49.02%;8.20%;ADC;Blitzcrank, Belveth, Skarner;Yuumi, Pyke, Rakan
+AurelionSol;50.00%;2.76%;ADC e Mid;Brand, Camille, Galio;Elise, Bard, KSante
+Aurora;52.10%;3.34%;Mid e Top;Alistar, Fiora, Gnar;Camille, Corki, Belveth
+Azir;53.33%;4.50%;Mid;AurelionSol, Hwei, Singed;Sion, Sett, Zoe
+Bard;59.38%;3.84%;Suporte;Azir, KSante, Kindred;AurelionSol, Amumu, Galio
+Belveth;43.64%;2.20%;Jungle;Annie, Blitzcrank, Gnar;Blitzcrank, Aurora, Jax
+Blitzcrank;51.57%;4.46%;Suporte;Anivia, Kayle, Kindred;Aurora, Anivia, Smolder
+Brand;45.64%;2.98%;Suporte e ADC;Akshan, Aphelios, Braum;Ambessa, Braum, Kalista
+Braum;48.45%;3.88%;Suporte;Ambessa, Bard, Diana;Akshan, Brand, Ivern
+Briar;42.08%;4.04%;Jungle;Fiora, Draven, Ivern;Shyvana, Shaco, Olaf
+Caitlyn;49.91%;11.46%;ADC;Skarner, Yorick, Ziggs;Vex, TahmKench, Tryndamere
+Camille;52.87%;6.28%;Top;Akshan, Graves, Ivern;Aurora, Nilah, Heimerdinger
+Cassiopeia;48.72%;1.56%;Mid e Top;Ambessa, Ivern, Gragas;Alistar, Morgana, Locke
+Chogath;45.79%;7.60%;Jungle e Top;Aurora, Bard, Cassiopeia;FiddleSticks, Zac, Nidalee
+Corki;50.40%;4.96%;ADC;Aurora, Kayle, Kindred;Annie, Aurora, Elise
+Darius;52.60%;7.30%;Top;Annie, Heimerdinger, Shyvana;Anivia, Poppy, Singed
+Diana;48.36%;7.94%;Mid e Jungle;Blitzcrank, Kennen, Velkoz;Akali, Leblanc, Poppy
+DrMundo;54.64%;3.88%;Top;Azir, Olaf, Tryndamere;Aatrox, Aurora, Ekko
+Draven;54.34%;3.46%;ADC;Annie, Evelynn, Kled;Fizz, Gnar, Hwei
+Ekko;50.73%;13.64%;Jungle e Mid;Amumu, Maokai, Braum;Evelynn, DrMundo, Udyr
+Elise;49.08%;3.26%;Jungle;Darius, KogMaw, Nocturne;Amumu, Annie, Corki
+Evelynn;51.47%;4.08%;Jungle;Blitzcrank, Briar, Karthus;Ekko, Kalista, Karthus
+Ezreal;44.48%;20.28%;ADC e Mid;Skarner, Sylas, Nunu;Smolder, Urgot, Annie
+FiddleSticks;55.28%;2.46%;Jungle;Galio, MissFortune, Malzahar;Alistar, Gragas, Fiora
+Fiora;47.64%;4.24%;Top;Bard, Galio, Kayle;Blitzcrank, FiddleSticks, Irelia
+Fizz;46.48%;6.54%;Mid;Akshan, Gnar, Ivern;Annie, Syndra, Ziggs
+Galio;55.12%;4.10%;Mid;Akshan, Belveth, Draven;Azir, Bard, Diana
+Gangplank;48.32%;7.16%;Top;AurelionSol, Annie, Corki;Ziggs, Tryndamere, Poppy
+Garen;48.77%;7.30%;Top;Belveth, Leona, Nunu;Ambessa, Sett, Singed
+Gnar;55.80%;4.48%;Top;Alistar, Anivia, Diana;Annie, Blitzcrank, Draven
+Gragas;52.12%;7.56%;Top e Jungle;Heimerdinger, RekSai, Nidalee;Riven, Tryndamere, Velkoz
+Graves;50.87%;5.74%;Jungle;Belveth, Pyke, Morgana;Ziggs, Velkoz, KSante
+Gwen;48.37%;4.30%;Top e Jungle;Azir, Annie, Samira;Akali, Zaahen, Irelia
+Hecarim;54.26%;7.52%;Jungle;Illaoi, Galio, Lillia;Anivia, Rell, Rumble
+Heimerdinger;42.50%;1.60%;Top;Aatrox, Akali, Azir;Camille, Jayce, Janna
+Hwei;47.48%;5.56%;Mid e ADC;Aphelios, Smolder, Skarner;Akali, Camille, Lillia
+Illaoi;47.73%;2.64%;Top;Garen, Karthus, Kayle;Irelia, Katarina, Zilean
+Irelia;49.59%;7.34%;Top e Mid;Amumu, Gwen, Poppy;Cassiopeia, Ornn, Nunu
+Ivern;49.57%;2.30%;Jungle;Ambessa, AurelionSol, Fiora;Ashe, Ambessa, Braum
+Janna;50.65%;7.70%;Suporte;Bard, Morgana, RekSai;AurelionSol, Vex, Tryndamere
+JarvanIV;52.80%;5.72%;Jungle;Illaoi, FiddleSticks, Lissandra;Akshan, Nautilus, Rumble
+Jax;47.83%;6.44%;Top;Anivia, Draven, FiddleSticks;Belveth, Rell, Gnar
+Jayce;46.11%;6.94%;Top e Jungle;Annie, Elise, Olaf;Kled, Heimerdinger, RekSai
+Jhin;48.31%;14.82%;ADC;Kindred, Quinn, Ivern;AurelionSol, Sivir, Lucian
+Jinx;51.48%;11.46%;ADC;Skarner, Neeko, MissFortune;KogMaw, Skarner, Nidalee
+KSante;44.19%;3.44%;Top;Akshan, Ambessa, Locke;AurelionSol, Khazix, Kennen
+Kaisa;52.10%;20.50%;ADC;Brand, Amumu, Singed;Corki, MissFortune, Vayne
+Kalista;49.31%;4.34%;ADC;Azir, Briar, Sejuani;Anivia, FiddleSticks, Evelynn
+Karma;47.81%;13.26%;Suporte;Brand, Taric, Smolder;Rumble, Lulu, Riven
+Karthus;53.81%;3.94%;Jungle e ADC;Akshan, Galio, Nidalee;Amumu, Shyvana, Orianna
+Kassadin;51.41%;7.08%;Mid;Aurora, Cassiopeia, Kindred;Annie, Riven, Varus
+Katarina;51.60%;8.76%;Mid;Kennen, Nidalee, Mordekaiser;Annie, Anivia, MissFortune
+Kayle;56.04%;3.64%;Top;Akshan, Briar, Bard;Aatrox, Corki, Irelia
+Kayn;48.23%;9.58%;Jungle;Aurora, Sejuani, XinZhao;Olaf, Udyr, Darius
+Kennen;53.42%;2.92%;Top;Anivia, Ambessa, Azir;Aatrox, Graves, KSante
+Khazix;49.80%;4.90%;Jungle;Akshan, Brand, Draven;Karthus, Viktor, Zeri
+Kindred;56.25%;2.56%;Jungle;Kayle, Yorick, XinZhao;Galio, Janna, Diana
+Kled;53.26%;1.84%;Top;Hwei, Galio, Kalista;Annie, Bard, Draven
+KogMaw;50.30%;3.34%;ADC;Akali, Ambessa, Annie;Amumu, Aurora, Belveth
+Leblanc;51.35%;5.18%;Mid;Annie, AurelionSol, DrMundo;Ahri, Diana, Taric
+LeeSin;47.09%;10.32%;Jungle;Orianna, RekSai, Vex;Udyr, Varus, Rumble
+Leona;53.04%;4.60%;Suporte;Ambessa, Belveth, Draven;Amumu, Ambessa, Poppy
+Lillia;52.47%;3.24%;Jungle;Ashe, AurelionSol, FiddleSticks;Bard, Hwei, Galio
+Lissandra;55.86%;4.44%;Mid;Bard, Sejuani, Rumble;Aurora, Neeko, Velkoz
+Locke;45.02%;5.42%;Mid;Evelynn, Gnar, JarvanIV;AurelionSol, Cassiopeia, Illaoi
+Lucian;48.93%;8.42%;ADC;Lillia, Kled, Smolder;Akshan, Nunu, Nidalee
+Lulu;49.64%;16.48%;Suporte;Poppy, Maokai, Urgot;Seraphine, Morgana, Neeko
+Lux;52.07%;14.52%;Mid e Suporte;Rumble, Illaoi, Kennen;Kindred, Nunu, Lissandra
+Malphite;48.61%;7.94%;Top;Sion, Shen, AurelionSol;Nunu, Kayle, Shen
+Malzahar;48.84%;5.16%;Mid;Aphelios, Kled, Sejuani;Anivia, Bard, Aurora
+Maokai;48.80%;2.50%;Suporte e Jungle;Ambessa, Aphelios, Corki;Aatrox, Bard, Kayle
+MasterYi;51.16%;6.06%;Jungle;Amumu, Anivia, Olaf;Bard, Lissandra, Rell
+Mel;49.10%;5.54%;Mid e ADC;Nunu, Rell, Quinn;Akshan, Cassiopeia, Rumble
+Milio;49.10%;11.08%;Suporte;Rammus, Ziggs, Yuumi;Belveth, Kled, Poppy
+MissFortune;56.57%;5.94%;ADC;Annie, Skarner, Vex;Akshan, Kayle, Katarina
+MonkeyKing;51.38%;6.50%;Jungle;Annie, Aurora, Brand;Annie, Velkoz, Vex
+Mordekaiser;55.46%;4.58%;Top;Amumu, AurelionSol, Aurora;Shyvana, TahmKench, Kayle
+Morgana;52.49%;4.42%;Suporte;FiddleSticks, Camille, Lillia;Anivia, Kled, Illaoi
+Naafiri;44.72%;4.92%;Jungle;JarvanIV, Rumble, Sejuani;Ambessa, Annie, Kayle
+Nami;53.67%;18.52%;Suporte;Urgot, TahmKench, AurelionSol;Maokai, Sejuani, Ambessa
+Nasus;50.25%;4.06%;Top;Annie, Ambessa, Elise;Azir, Aphelios, KogMaw
+Nautilus;49.42%;8.62%;Suporte;Cassiopeia, Leona, FiddleSticks;Anivia, Cassiopeia, Annie
+Neeko;40.80%;2.50%;Suporte;Ambessa, Braum, Brand;Ahri, Ambessa, Vayne
+Nidalee;60.78%;2.04%;Jungle;Ambessa, DrMundo, Mordekaiser;Ambessa, Blitzcrank, Alistar
+Nilah;44.44%;0.90%;ADC;Ashe, Briar, Caitlyn;Azir, Camille, FiddleSticks
+Nocturne;52.23%;4.48%;Jungle;Bard, Annie, Kayle;Akshan, Rell, Zaahen
+Nunu;50.56%;1.78%;Jungle;Braum, Diana, Draven;Malphite, Jayce, Irelia
+Olaf;52.55%;2.74%;Top;Elise, Karma, KSante;Aatrox, Aurora, Briar
+Orianna;52.81%;3.56%;Mid;Ambessa, Brand, Kindred;Kayle, Gwen, Karthus
+Ornn;53.06%;3.92%;Top;Bard, Urgot, Trundle;Annie, Aphelios, Lissandra
+Pantheon;45.56%;5.18%;Top e Suporte;Annie, FiddleSticks, Gnar;Bard, Fiora, TahmKench
+Poppy;61.83%;2.62%;Top e Suporte;Gragas, Illaoi, Karthus;Belveth, Annie, Alistar
+Pyke;46.76%;4.32%;Suporte;Aurora, KSante, Hecarim;Ashe, AurelionSol, Zaahen
+Qiyana;49.11%;8.96%;Jungle e Mid;Nidalee, Kled, Shen;Viego, Shyvana, Illaoi
+Quinn;56.38%;5.64%;Jungle e Top;Ambessa, Azir, Taric;Bard, Brand, Braum
+Rakan;48.02%;5.04%;Suporte;Blitzcrank, Kennen, Skarner;Ashe, Illaoi, Azir
+Rammus;54.33%;2.54%;Jungle;Ambessa, AurelionSol, Evelynn;Corki, Kalista, Pantheon
+RekSai;51.22%;1.64%;Jungle;Alistar, Ambessa, Galio;Azir, Tristana, Seraphine
+Rell;57.14%;3.08%;Suporte;Aphelios, Braum, Maokai;FiddleSticks, Draven, Aurora
+Renata;41.07%;2.24%;Suporte;Annie, Aphelios, Garen;Quinn, Sejuani, Taliyah
+Renekton;46.80%;6.88%;Top;Annie, Karthus, Rell;Sett, Lillia, Maokai
+Rengar;48.73%;6.32%;Jungle;Ryze, Maokai, Nidalee;Zaahen, Kindred, Nidalee
+Riven;50.87%;4.60%;Top;Aurora, DrMundo, Kayle;Annie, Kennen, Garen
+Rumble;48.19%;1.66%;Top;Bard, Aurora, Gnar;Ahri, Blitzcrank, Karma
+Ryze;45.83%;2.88%;Mid e Top;Ambessa, Blitzcrank, Gnar;Garen, KSante, Lissandra
+Samira;41.92%;3.34%;ADC;Anivia, Ambessa, Aurora;Braum, Malzahar, Nidalee
+Sejuani;53.33%;2.40%;Jungle;Ambessa, Blitzcrank, Graves;Fizz, Gnar, Corki
+Senna;51.02%;5.88%;Suporte;Nunu, Nidalee, Tryndamere;Akshan, TahmKench, Zeri
+Seraphine;48.95%;9.52%;Suporte;Belveth, Gwen, Rell;Soraka, RekSai, Nunu
+Sett;47.58%;4.96%;Top;Anivia, Brand, Nunu;FiddleSticks, Renekton, Shaco
+Shaco;49.84%;6.34%;Jungle;AurelionSol, Camille, Rammus;Taric, Lissandra, Kennen
+Shen;48.56%;4.16%;Top;Karthus, Heimerdinger, Nidalee;Rell, Malphite, Gangplank
+Shyvana;48.50%;4.00%;Jungle;Anivia, Azir, FiddleSticks;Ambessa, Briar, Karthus
+Singed;50.75%;2.68%;Top;FiddleSticks, Draven, Kassadin;Amumu, Blitzcrank, Janna
+Sion;50.00%;6.20%;Top e Jungle;Annie, Cassiopeia, Kayle;Azir, Annie, Aurora
+Sivir;48.90%;7.28%;ADC;Belveth, Rammus, Renata;Leona, Jhin, Varus
+Skarner;56.90%;1.16%;Jungle;AurelionSol, Draven, Darius;Alistar, Gnar, Jinx
+Smolder;53.28%;5.18%;ADC;Poppy, Riven, Olaf;Bard, Blitzcrank, Karthus
+Sona;51.70%;7.66%;Suporte;Belveth, Lillia, Leona;Draven, Gwen, Zyra
+Soraka;55.36%;8.02%;Suporte;Poppy, Trundle, Nocturne;Seraphine, Trundle, Orianna
+Swain;45.53%;4.70%;Suporte e ADC;Akshan, Illaoi, TahmKench;Ambessa, Bard, Taliyah
+Sylas;50.85%;9.44%;Mid e Jungle;Rell, MasterYi, Urgot;Brand, Nidalee, XinZhao
+Syndra;51.10%;7.28%;Mid;Poppy, Lissandra, Alistar;Singed, Shyvana, Karthus
+TahmKench;52.67%;3.00%;Top e Suporte;Fiora, JarvanIV, Locke;Aatrox, Amumu, Chogath
+Taliyah;49.23%;5.20%;Mid e Jungle;Annie, Ashe, Bard;Sejuani, Shyvana, Swain
+Talon;49.69%;9.58%;Jungle e Mid;Rumble, Belveth, Gwen;Trundle, Nidalee, Nilah
+Taric;43.86%;1.14%;Suporte;Ahri, Alistar, Diana;Amumu, Aphelios, Shaco
+Teemo;53.12%;4.48%;Top;Maokai, Ryze, Renata;Alistar, Akshan, Draven
+Thresh;48.09%;13.10%;Suporte;Annie, Cassiopeia, Trundle;Poppy, Ryze, Rumble
+Tristana;49.74%;7.56%;ADC;Ziggs, Taric, Vayne;Ambessa, Anivia, Azir
+Trundle;47.37%;1.90%;Top e Jungle;Braum, Fizz, Mordekaiser;Heimerdinger, Xerath, Malzahar
+Tryndamere;50.00%;2.56%;Top;Aurora, Diana, Malphite;Amumu, Gragas, Janna
+TwistedFate;50.38%;5.20%;Mid;Akshan, Bard, Karthus;Belveth, Vi, Kennen
+Twitch;46.92%;7.46%;ADC;Rumble, RekSai, Maokai;Belveth, Elise, DrMundo
+Udyr;50.78%;3.86%;Jungle;AurelionSol, Cassiopeia, Kindred;Chogath, Amumu, Rengar
+Urgot;50.53%;1.90%;Top;Evelynn, FiddleSticks, DrMundo;Anivia, AurelionSol, Brand
+Varus;52.20%;3.64%;ADC;Akshan, Kayle, Khazix;Braum, Camille, Belveth
+Vayne;49.69%;6.48%;ADC e Top;Aurora, Belveth, Annie;Xerath, Leona, Neeko
+Veigar;45.67%;4.16%;Mid e ADC;Fiora, KogMaw, Leblanc;Velkoz, Rumble, Orianna
+Velkoz;57.49%;3.34%;Suporte;Karthus, Kindred, Jayce;Lissandra, Gragas, Evelynn
+Vex;49.46%;1.86%;Mid;Bard, Aurora, Garen;Bard, Janna, Caitlyn
+Vi;43.52%;4.32%;Jungle;Bard, Belveth, Aurora;Ekko, Aphelios, Anivia
+Viego;47.00%;9.32%;Jungle;Ryze, Aurora, Orianna;Qiyana, Kennen, MonkeyKing
+Viktor;51.62%;7.40%;Mid;Kennen, Fiora, Poppy;Nunu, Varus, Khazix
+Vladimir;51.95%;9.74%;Mid;Cassiopeia, Trundle, Rell;Ziggs, Kayle, Kalista
+Volibear;49.60%;5.04%;Top;Alistar, Kayle, Riven;Aatrox, Akshan, Poppy
+Warwick;47.83%;3.68%;Jungle e Top;Amumu, Camille, Heimerdinger;Alistar, MonkeyKing, Aurora
+Xayah;54.55%;6.38%;ADC;Bard, Illaoi, TahmKench;Amumu, Nidalee, Neeko
+Xerath;46.06%;4.82%;Mid e Suporte;Rammus, Ziggs, Yorick;Alistar, Rammus, Rumble
+XinZhao;54.48%;2.68%;Jungle;Akshan, AurelionSol, Lillia;DrMundo, Garen, Fiora
+Yasuo;50.96%;16.68%;Mid e Top;Nilah, XinZhao, Braum;Vex, Amumu, Briar
+Yone;49.84%;12.84%;Mid e Top;Poppy, XinZhao, Shen;Fiora, TahmKench, Lissandra
+Yorick;40.91%;2.64%;Top;Anivia, Alistar, Ashe;Galio, Draven, Bard
+Yunara;48.06%;10.32%;ADC;Belveth, Karthus, Rumble;Bard, Varus, TwistedFate
+Yuumi;45.49%;5.32%;Suporte;Cassiopeia, Heimerdinger, Hecarim;Ashe, Kalista, Urgot
+Zaahen;50.88%;4.56%;Top e Jungle;Gnar, Quinn, Morgana;Amumu, Nocturne, Lissandra
+Zac;50.00%;3.48%;Jungle e Top;Annie, Azir, Cassiopeia;Chogath, Kayle, JarvanIV
+Zed;46.64%;13.38%;Mid;Vex, Velkoz, Maokai;Kled, Draven, Olaf
+Zeri;50.00%;4.52%;ADC;Annie, DrMundo, Galio;Khazix, Lillia, Galio
+Ziggs;53.04%;2.30%;ADC e Mid;Akshan, Ambessa, Blitzcrank;Aatrox, Graves, Fizz
+Zilean;48.59%;4.98%;Suporte;AurelionSol, MonkeyKing, Nasus;Illaoi, Yuumi, Fiora
+Zoe;48.58%;4.94%;Mid e Suporte;Azir, Bard, DrMundo;Azir, Lillia, Pyke
+Zyra;50.00%;2.96%;Suporte e Jungle;Alistar, Anivia, Belveth;AurelionSol, Camille, Lillia

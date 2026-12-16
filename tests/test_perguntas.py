@@ -18,15 +18,14 @@ def carrega():
 
 def test_pergunta1_dados_reais():
   r = pergunta1(carrega())
-  assert r["campeao"] == "Viktor"
-  assert r["win_rate"] == 70.59
-  assert r["sinergia"] == "Lulu"
+  assert r["campeao"] == "Poppy"
+  assert r["win_rate"] == 61.83
+  assert r["sinergia"] == "Annie"
 
 
 def test_pergunta1_com_pick_minimo_muda_a_resposta():
-  # exigindo pick rate >= 8%, o Viktor (6,8%) sai e outro campeão assume
   r = pergunta1(carrega(), pick_minimo=8)
-  assert r["campeao"] != "Viktor"
+  assert r["campeao"] != "Poppy"
 
 
 def test_pergunta1_dados_de_exemplo():
@@ -47,6 +46,6 @@ def test_pergunta1_sem_ninguem_em_duas_rotas():
 
 def test_pergunta2_dados_reais():
   r = pergunta2(carrega())
-  assert r["maior"] == ("Ezreal", 21.8)
-  assert r["menor"] == ("Nilah", 1.0)
-  assert r["mediana"][0] == "Sivir"
+  assert r["maior"] == ("Kaisa", 20.5)
+  assert r["menor"] == ("Nilah", 0.9)
+  assert r["mediana"][0] == "Xerath"
