@@ -8,7 +8,7 @@ from src.analisador import Analisador
 from src.perguntas import champions_para_tabela, pergunta1, pergunta2
 
 CAMINHO_DADOS = "data/dados.txt"
-TOTAL_PARTIDAS = 500   # partidas coletadas (QTD_PARTIDAS do coleta.py); usado só para estimar nº de jogos
+TOTAL_PARTIDAS = 5000   
 
 st.set_page_config(page_title="Análise de campeões do LoL", layout="wide")
 
