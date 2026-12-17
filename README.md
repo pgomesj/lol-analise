@@ -57,8 +57,7 @@ por `.venv\Scripts\activate`.
 os campeões (com filtro por rota). Ele usa a classe `Analisador` para ler o `dados.txt` e as
 funções de `src/perguntas.py` para responder as perguntas.
 
-Painel publicado: _(cole aqui o link do Streamlit Community Cloud)_
-
+Painel publicado: https://lolanalysisbygabrielandarth.streamlit.app/
 ## Como coletar dados novos (precisa de chave)
 
 1. Instale as dependências (passo acima).
